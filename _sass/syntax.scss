@@ -209,5 +209,106 @@
   color: #bbbbbb;
 }
 .highlight {
-  background-color: #f8f8f8;
+  background-color: var(--code-bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .highlight .c,
+  .highlight .ch,
+  .highlight .cd,
+  .highlight .cm,
+  .highlight .c1,
+  .highlight .cs,
+  .highlight .cp,
+  .highlight .cpf,
+  .highlight .gh,
+  .highlight .go,
+  .highlight .gu,
+  .highlight .bp,
+  .highlight .w {
+    color: #8f9691;
+  }
+  .highlight .k,
+  .highlight .kc,
+  .highlight .kd,
+  .highlight .kn,
+  .highlight .kp,
+  .highlight .kr,
+  .highlight .kv,
+  .highlight .o,
+  .highlight .ow,
+  .highlight .sa,
+  .highlight .ge {
+    color: #e4e4e2;
+  }
+  .highlight .kt,
+  .highlight .nc,
+  .highlight .nt {
+    color: #9db4e8;
+  }
+  .highlight .m,
+  .highlight .mb,
+  .highlight .mf,
+  .highlight .mh,
+  .highlight .mi,
+  .highlight .mo,
+  .highlight .mx,
+  .highlight .il,
+  .highlight .na,
+  .highlight .no,
+  .highlight .nv,
+  .highlight .vc,
+  .highlight .vg,
+  .highlight .vi,
+  .highlight .vm,
+  .highlight .nd {
+    color: #5cc4c4;
+  }
+  .highlight .s,
+  .highlight .s1,
+  .highlight .s2,
+  .highlight .sb,
+  .highlight .sc,
+  .highlight .sd,
+  .highlight .se,
+  .highlight .sh,
+  .highlight .si,
+  .highlight .sx,
+  .highlight .dl,
+  .highlight .gr,
+  .highlight .gt {
+    color: #f08a8a;
+  }
+  .highlight .sr {
+    color: #6cc98a;
+  }
+  .highlight .ss,
+  .highlight .ni {
+    color: #e08cc4;
+  }
+  .highlight .nb {
+    color: #6cb8dc;
+  }
+  .highlight .ne,
+  .highlight .nf,
+  .highlight .fm,
+  .highlight .nl {
+    color: #f0a878;
+  }
+  .highlight .nn,
+  .highlight .gp {
+    color: #b4b4b4;
+  }
+  .highlight .err {
+    color: #ffb4b4;
+    background-color: #4a2226;
+  }
+  .highlight .gd {
+    color: #e4e4e2;
+    background-color: #4a2226;
+  }
+  .highlight .gi {
+    color: #e4e4e2;
+    background-color: #1f3d2a;
+  }
 }
