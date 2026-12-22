@@ -5,7 +5,7 @@ date: 2026-12-21
 categories: AI
 ---
 
-In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages, which increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.
+In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.
 
 If we [plot the universe of programs](https://claude.ai/code/cshk_01VZTty4Yxz4ZChr33PmboDWT8MSEt2pkYuJSayKAV7jby) by language, we can compare how much code it takes to represent a given program over time. The x-axis represents the year the language was introduced.  
 
