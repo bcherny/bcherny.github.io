@@ -48,3 +48,5 @@ It is easy to get caught up in the day-to-day as a programmer, but stepping back
 We are entering the software singularity: the point at which software becomes faster to build than to plan. It is a narrower idea than the singularity of [Good](https://gwern.net/doc/ai/1966-good.pdf), [Vinge](https://edoras.sdsu.edu/~vinge/misc/singularity.html), [Kurzweil](https://www.thekurzweillibrary.com/images/SingularityisNear_Chapter1.pdf), and [Hanson](https://spectrum.ieee.org/economics-of-the-singularity). It doesn't require machines smarter than we are, only ones that can turn an idea into working software faster than we can decide what comes next. And perhaps, it is the first evidence of a general singularity in the making.
 
 What comes next? That is up to all of us.
+
+![](/assets/images/2026-12-21-software-singularity/closing-4-prompt.png)
